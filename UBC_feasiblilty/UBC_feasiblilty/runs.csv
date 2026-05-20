@@ -1,0 +1,1 @@
+runID,seed,mode,systemLabel,fsmAgents,ubcAgents,enemies,stepsEnd,agentsStart,agentsAliveEnd,deaths,meanDeathStep,agree,agreementRate,meanFSM_ns,meanUBC_ns,meanUBC_FSMlike_ns,peakWS_MB,runtime_ms,actDrink,actEat,actRest,actAvoid,actExplore,actMoveToWater,actMoveToFood,actMoveToRest,actIdle,exploredAverage
